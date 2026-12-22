@@ -1,8 +1,8 @@
 'use strict';
 
-const OWNER = 'harvey-moeid';
-const STUDIO = 'byga-voice-studio';
-const STORAGE = 'byga-voice-storage';
+const OWNER = 'krajan121';
+const STUDIO = 'voice';
+const STORAGE = 'voice-storage';
 const WORKFLOW = 'dialog-parallel.yml';
 const API = 'https://api.github.com';
 const IDLE_MS = 30 * 60 * 1000;

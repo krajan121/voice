@@ -18,7 +18,7 @@ concurrency:
   queue: max
 
 env:
-  STORAGE_REPO: harvey-moeid/byga-voice-storage
+  STORAGE_REPO: krajan121/voice-storage
   BACKEND_REPO: https://github.com/tc-mb/llama.cpp-omni.git
   BACKEND_COMMIT: 88bd37eb671f67cf8d747140ed100231756e0bc3
   MODEL_REPO: DennisHuang648/VoxCPM2-GGUF   # pihak ketiga: hanya untuk uji
